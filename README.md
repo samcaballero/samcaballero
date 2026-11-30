@@ -72,3 +72,4 @@ Law Graduate, **UNAM** (Environmental Law) · First Cohort, **Centro Público de
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samuel--caballero--mx-0A66C2?style=flat-square)](https://www.linkedin.com/in/samuel-caballero-mx)
 [![LexLoop](https://img.shields.io/badge/Live%20Product-lexloop.dev-111827?style=flat-square)](https://lexloop.dev)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/TU_USUARIO)
