@@ -60,7 +60,7 @@ AI-powered regulatory compliance diagnostic for Mexican e-commerce and manufactu
 
 ## Background
 
-**Law Alumnus, UNAM** · First & Second Cohorts, **Centro Público de Formación en Inteligencia Artificial (CPFIA)** · Specialization in Corporate Sustainability · **GitHub Developer Program Member**
+**Law, UNAM** · First & Second Cohorts, **Centro Público de Formación en Inteligencia Artificial (CPFIA)** · Specialization in Corporate Sustainability · **GitHub Developer Program Member**
 
 > **Focus:** Bridging applied AI, enterprise backend reliability, and LegalTech for Latin American organizations.
 
