@@ -10,8 +10,9 @@ Dual background in **Environmental Law (UNAM)** and **Artificial Intelligence (F
 
 ## Featured Systems & Public Work
 
-### 1. [`denue-scian-finetune`](https://github.com/samcaballero/denue-scian-finetune) `Python` `Model Fine-Tuning`
-Domain-specific model fine-tuning pipeline built on Mexico's **INEGI DENUE & SCIAN** economic classification datasets. Focused on structured classification accuracy and reproducible training workflows on real-world Mexican business data.
+### 1. [`denue-scian-finetune`](https://github.com/samcaballero/denue-scian-finetune) `Python` `QLoRA` `Qwen3`
+QLoRA fine-tuning of **Qwen3-0.6B** and **Qwen3-4B** (Unsloth) on INEGI's DENUE dataset to classify Mexican business names into 6-digit SCIAN 2023 codes. Evaluated on a frozen, pre-registered 2,000-row test set: fine-tuned **Qwen3-4B** reached **71.6% exact class accuracy** and **86.1% sector accuracy** (+2.1 pp over a TF-IDF + Logistic Regression baseline; 0% invalid codes).  
+→ **Models on Hugging Face:** [Qwen3-4B LoRA](https://huggingface.co/samcaballero/denue-scian-qwen3-4b-lora) · [Qwen3-0.6B LoRA & GGUF](https://huggingface.co/samcaballero/denue-scian-qwen3-0.6b-lora-gguf)
 
 ### 2. [`hookrelay`](https://github.com/samcaballero/hookrelay) `Java` `Backend Infrastructure`
 Self-hostable webhook gateway engineered for production reliability—featuring cryptographic signature verification, automated retry policies, and a live event inspector for debugging asynchronous AI and SaaS integrations.
