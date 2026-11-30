@@ -2,9 +2,7 @@
 
 **AI Systems Builder · AI Implementation Specialist** · Mexico City
 
-I design, fine-tune, and deploy production AI systems for organizations operating in regulated, data-intensive environments—owning the full lifecycle from model adaptation and enterprise databases to resilient backend integrations and live apps.
-
-Dual background in **Environmental Law (UNAM)** and **Artificial Intelligence (First Cohort, CPFIA México)**, focused on applied AI, enterprise data reliability, and RegTech.
+I design, fine-tune, and deploy production AI systems for organizations operating in regulated, data-intensive environments—owning the full lifecycle from model adaptation and enterprise databases to resilient backend integrations, LegalTech tools, and live apps.
 
 ---
 
@@ -23,7 +21,7 @@ Database performance optimization lab running on INEGI's DENUE dataset, document
 ### 4. [`plsql-reclutamiento`](https://github.com/samcaballero/plsql-reclutamiento) `Oracle PL/SQL` `Enterprise Systems`
 Transactional recruitment pipeline engine built with explicit state machines, atomic transactions, automated unit testing (`utPLSQL`), and versioned schema migrations (`Liquibase`).
 
-### 5. [LexLoop](https://lexloop.dev) & [`lexloop-demo`](https://github.com/samcaballero/lexloop-demo) `TypeScript` `Applied AI / RegTech`
+### 5. [LexLoop](https://lexloop.dev) & [`lexloop-demo`](https://github.com/samcaballero/lexloop-demo) `TypeScript` `Applied AI / LegalTech`
 AI-powered regulatory compliance diagnostic for Mexican e-commerce and manufacturing companies under Mexico's General Circular Economy Law (LGEC)—including the Generative UI Hackathon prototype.  
 → **Live:** [lexloop.dev](https://lexloop.dev)
 
@@ -62,9 +60,9 @@ AI-powered regulatory compliance diagnostic for Mexican e-commerce and manufactu
 
 ## Background
 
-Law Graduate, **UNAM** (Environmental Law) · First Cohort, **Centro Público de Formación en Inteligencia Artificial (CPFIA)** · Specialization in Corporate Sustainability · **GitHub Developer Program Member**
+**Law Alumnus, UNAM** · First & Second Cohorts, **Centro Público de Formación en Inteligencia Artificial (CPFIA)** · Specialization in Corporate Sustainability · **GitHub Developer Program Member**
 
-> **Focus:** Bridging applied AI, enterprise backend reliability, and regulatory compliance for Latin American organizations.
+> **Focus:** Bridging applied AI, enterprise backend reliability, and LegalTech for Latin American organizations.
 
 ---
 
@@ -72,4 +70,4 @@ Law Graduate, **UNAM** (Environmental Law) · First Cohort, **Centro Público de
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samuel--caballero--mx-0A66C2?style=flat-square)](https://www.linkedin.com/in/samuel-caballero-mx)
 [![LexLoop](https://img.shields.io/badge/Live%20Product-lexloop.dev-111827?style=flat-square)](https://lexloop.dev)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/TU_USUARIO)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/samcaballero)
