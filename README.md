@@ -31,13 +31,18 @@ AI-powered regulatory compliance diagnostic for Mexican e-commerce and manufactu
 
 ## Tech Stack
 
-**AI & Models**  
+**AI Models & Systems**  
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-191919?style=flat-square&logo=anthropic&logoColor=D97757)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Model Fine-Tuning](https://img.shields.io/badge/Model%20Fine--Tuning-0F172A?style=flat-square)
-![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-0F172A?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-16A34A?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-111111?style=flat-square)
+![Open Weights](https://img.shields.io/badge/Open%20Weights-0EA5E9?style=flat-square)
+![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-334155?style=flat-square)
+
+**Fine-Tuning & ML Tooling**  
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Unsloth](https://img.shields.io/badge/Unsloth-10B981?style=flat-square)
+![Model Fine-Tuning](https://img.shields.io/badge/Model%20Fine--Tuning-334155?style=flat-square)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
 
 **Backend & Enterprise Data**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -47,9 +52,10 @@ AI-powered regulatory compliance diagnostic for Mexican e-commerce and manufactu
 ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)
 
-**Web & Deployment**  
+**Web & Infrastructure**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
